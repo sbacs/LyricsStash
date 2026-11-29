@@ -2,12 +2,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import { catalogProvider, lyricsProvider } from './providers';
-import { CatalogProvider, LyricsProvider, Track } from './types';
+import { Track } from './types';
 
 interface Store {
     id: string;
-    catalogProvider: CatalogProvider;
-    lyricsProvider: LyricsProvider;
     lastSelectedTrack: Track | null;
 
     setLastSelectedTrack: (t: Track) => void;
